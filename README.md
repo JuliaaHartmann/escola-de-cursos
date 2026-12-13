@@ -15,7 +15,7 @@ A plataforma permite administrar a estrutura dos cursos, acompanhar a formação
 </p>
 
 <p align="center">
-  <a href="LINK_DA_APLICACAO">
+  <a href="escola-de-cursos-d6bagnbrc3h9dacj.chilecentral-01.azurewebsites.net">
     <img src="https://img.shields.io/badge/🌐_ACESSAR_APLICAÇÃO_PUBLICADA-4169A1?style=plastic" alt="Acessar aplicação publicada">
   </a>
 </p>
