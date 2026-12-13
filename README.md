@@ -16,7 +16,7 @@ A plataforma permite administrar a estrutura dos cursos, acompanhar a formação
 
 <p align="center">
   <a href="LINK_DA_APLICACAO">
-    <strong>🌐 Acessar aplicação publicada</strong>
+    <img src="https://img.shields.io/badge/🌐_ACESSAR_APLICAÇÃO_PUBLICADA-4169A1?style=plastic" alt="Acessar aplicação publicada">
   </a>
 </p>
 
